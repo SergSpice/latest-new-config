@@ -135,6 +135,14 @@ return {
 
         stylua = {}, -- Used to format Lua code
 
+        rust_analyzer = {},
+        ts_ls = {},
+        cssls = {},
+        emmet_language_server = {},
+        html = {},
+        jsonls = {},
+        tailwindcss = {},
+        marksman = {},
         -- Special Lua Config, as recommended by neovim help docs
         lua_ls = {
           on_init = function(client)
